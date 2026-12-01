@@ -1,0 +1,8 @@
+# Python 3.11 or newer is required.
+# Install with:  pip install -r requirements.txt
+streamlit>=1.67      # web interface
+scikit-learn>=1.5    # machine learning (Random Forest)
+pandas>=2.2          # data tables
+numpy>=1.26          # numerical operations
+plotly>=5.24         # interactive charts
+joblib>=1.4          # saving / loading the trained model

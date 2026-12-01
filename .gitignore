@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local prediction history (created when the app runs)
+data/predictions.db
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
